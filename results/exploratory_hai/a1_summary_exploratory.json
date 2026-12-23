@@ -1,0 +1,51 @@
+{
+ "label": "EXPLORATORY",
+ "note_sha256": "0f0b2df4739be474757160ee51c6097c165d8967c546f3eb8b36718e11d10699",
+ "seed": 20261214,
+ "n_boot": 2000,
+ "reproduce_lod50_maxdev": 0.0,
+ "bands": {
+  "22.04": {
+   "<0": 31,
+   "[0,2)": 14,
+   "[2,5)": 2,
+   ">=5": 10
+  },
+  "23.05": {
+   "<0": 29,
+   "[0,2)": 13,
+   "[2,5)": 0,
+   ">=5": 10
+  }
+ },
+ "floor_at_minus8": {
+  "22.04": 0,
+  "23.05": 0
+ },
+ "log2D_range": {
+  "22.04": {
+   "min": -1.643748661173568,
+   "max": 12.74223751384457
+  },
+  "23.05": {
+   "min": -0.7165146600307467,
+   "max": 12.850698680702115
+  }
+ },
+ "N0": 11,
+ "n_detectors_both_finite": 12,
+ "reading": "LoD50 not estimable with this dose design (exploratory reading)",
+ "n_extrap_ref": 0,
+ "n_extrap_new": 0,
+ "n_delta_ci95_contains0_or_undet": 11,
+ "interaction": {
+  "coef": -0.0640650189093265,
+  "ci90": [
+   -0.24321795876754987,
+   0.057992370242733404
+  ],
+  "n_ok": 2000,
+  "reading": "no different slope seen (exploratory reading)"
+ },
+ "seconds": 402.8
+}

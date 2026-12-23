@@ -1,0 +1,7 @@
+part,set,L_h,n_blocks,n_clean
+test,E2,1,79,17
+test,E2,2,39,5
+val,E1,1,24,24
+val,E1,2,12,12
+val,V-cal,1,25,25
+val,V-cal,2,12,12

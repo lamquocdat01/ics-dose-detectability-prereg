@@ -1,0 +1,29 @@
+# CODE_HASHES - N03 P2t (TEP Mode 1). Lập 17-12-2026 08:04:29 +0700. SHA-256; đường dẫn tương đối so với D:/NEW60/02 Working
+# Pipeline kiểm các dòng sau trước khi chạy:
+c11efdb38abbecd4a57ed4f3e7065d4ad7673b2e42aa633f343b7efb57d09cf0  N03_ICS-alert-budget-per-shift/code/l1t_config.py
+f0633da09d73dcad12b2abe3fc471d94a7915711a662fc474969203bc9d19843  N03_ICS-alert-budget-per-shift/code/l1t_layout.py
+1b22fbb78f8d61965fef03f600543a5ec30eff6cf70416464ddf91e9b5286cac  N03_ICS-alert-budget-per-shift/code/l1t_lib.py
+4b8c105028a2d70a2b1cc85fcabae10dce8466fdda20c85cd5b002a22ac632ee  N03_ICS-alert-budget-per-shift/code/l1t_pipeline.py
+93237368b255fba8faac0c276d1c31559e4950ff07cf1caa2d9420db5d10a327  N03_ICS-alert-budget-per-shift/code/l1t_detworker.py
+63175c1d87ba409027b0ff7a06f1c562e575d7a6ba53cbb98302ee9d9a6cfb29  N03_ICS-alert-budget-per-shift/code/l1t_select.py
+3a38407ff12ce08716c818f5b85f8b36f57eeb894211edb6f69e343081c61f68  N03_ICS-alert-budget-per-shift/code/l1_lib.py
+de460e62390f6b20bdd1363926ef4fe848abc468ca2f2853a0f83b6bb06b8ce9  N03_ICS-alert-budget-per-shift/code/l1_tests.py
+796fe1cf3b5846bed3d28f1c89efb76c05759af2269ee4f63235cb645560799a  N03_ICS-alert-budget-per-shift/code/l1p_lib.py
+e6e1d016a89417c0707c363da30810f89b49086eedce164218f74afc80325129  N03_ICS-alert-budget-per-shift/code/l1p_config.py
+9b555544698e941ab5dd86b00fd6ea688692841d23bbddbdebeda2091f41a0b3  N03_ICS-alert-budget-per-shift/code/cc_lib.py
+e2824c7ef4aea124b5025832394194cba0f86ee139800684c2937448977eff9b  N03_ICS-alert-budget-per-shift/code/cc_r0_rebuild.py
+ee124c0290f9f08520ec0a5bdfecb54204ca760936ace99b28cef4c4b343868d  N03_ICS-alert-budget-per-shift/code/n03_common.py
+9ee2df894a5538d787cc30489aca41c3a7019ef977129c7fe6bf6e84f623a004  N03_ICS-alert-budget-per-shift/code/b3_compute.py
+61fa38dfd607dab16d3e0e1985148038c29f74ed0134d65636e500d0c849ad3f  N03_ICS-alert-budget-per-shift/code/lam.py
+c495ea5137f7ae1dcfc6dcb822996178c65ce35d50a5fbe3b0d7344d93fcf991  N03_ICS-alert-budget-per-shift/code/s0b_lib.py
+9f155e3b2530a173bc68450e6623a7d6244025a118400f4e7aef21f1c62f6ad4  N03_ICS-alert-budget-per-shift/code/s0b_s3.py
+260dabb32ab8f200432411badac89bb81c50adb9bfb6e426c3c22cf8a8354169  N03_ICS-alert-budget-per-shift/code/cc_2_burst.py
+e82be222f6f537b4e3d930d90e0d9e782c74f11e61ec95255194f0752b526197  N03_ICS-alert-budget-per-shift/code/cc_3_session.py
+468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f  N10_ICS-attack-label-audit/code/p2007_detectors.py
+bb0c395fb8086bbdc9607f08a5eb832283a9bb88d0e380018586d4534154f5c8  N10_ICS-attack-label-audit/code/p2007_common.py
+11714ff3ba7c0eea6d51b8fbe203062187b071920da29c83c89d03f31dca556d  N03_ICS-alert-budget-per-shift/l1t/SELECTION_CELLS.csv
+d85a0df89e3e614a0b9244cd3f80bba826573cde27d585a3b22a11cdb17f55b1  N03_ICS-alert-budget-per-shift/l1t/SELECTION_HEALTHY.csv
+45b5e03247f47cb5074cb629bb32ef592e0de51c76b774edfaabac87497f769a  N03_ICS-alert-budget-per-shift/l1t/SELECTION_EXT.csv
+# Không do pipeline kiểm (tổng duyệt, đọc cây nhóm):
+cc174354ced0643a2929324b5b91fb34c8f202ab2e01e3749f221add15d37802  N03_ICS-alert-budget-per-shift/code/l1t_rehearsal.py
+80af8f508837220c051fbbd8b532802a7e3795716e5d9e3bbfb668298a067cf8  N03_ICS-alert-budget-per-shift/code/l1t_tree.py

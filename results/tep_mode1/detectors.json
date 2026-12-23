@@ -1,0 +1,271 @@
+{
+ "range": {
+  "version": "TEP1",
+  "detector": "range",
+  "status": "ok",
+  "seconds_fit_score": 0.7,
+  "seed": 20261203,
+  "hyperparams": {
+   "rule": "max_j distance outside train [min,max] (normalised)"
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 27.3
+ },
+ "zmax": {
+  "version": "TEP1",
+  "detector": "zmax",
+  "status": "ok",
+  "seconds_fit_score": 0.5,
+  "seed": 20261203,
+  "hyperparams": {
+   "sd_floor": 0.001
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 12.0
+ },
+ "mahal": {
+  "version": "TEP1",
+  "detector": "mahal",
+  "status": "ok",
+  "seconds_fit_score": 3.9,
+  "seed": 20261203,
+  "hyperparams": {
+   "estimator": "LedoitWolf",
+   "train_stride": 5
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 15.2
+ },
+ "pca": {
+  "version": "TEP1",
+  "detector": "pca",
+  "status": "ok",
+  "seconds_fit_score": 2.0,
+  "seed": 20261203,
+  "hyperparams": {
+   "var": 0.95,
+   "n_comp": 39,
+   "train_stride": 5
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 13.8
+ },
+ "iforest": {
+  "version": "TEP1",
+  "detector": "iforest",
+  "status": "ok",
+  "seconds_fit_score": 33.2,
+  "seed": 20261203,
+  "hyperparams": {
+   "n_estimators": 200,
+   "max_samples": 256,
+   "train_stride": 10
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 44.6
+ },
+ "hbos": {
+  "version": "TEP1",
+  "detector": "hbos",
+  "status": "ok",
+  "seconds_fit_score": 4.6,
+  "seed": 20261203,
+  "hyperparams": {
+   "bins": 50,
+   "eps": 1e-06,
+   "out_of_range": "max penalty"
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 17.2
+ },
+ "knn": {
+  "version": "TEP1",
+  "detector": "knn",
+  "status": "ok",
+  "seconds_fit_score": 5.0,
+  "seed": 20261203,
+  "hyperparams": {
+   "k": 5,
+   "train_stride": 100,
+   "n_ref": 894
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 16.8
+ },
+ "lof": {
+  "version": "TEP1",
+  "detector": "lof",
+  "status": "ok",
+  "seconds_fit_score": 7.1,
+  "seed": 20261203,
+  "hyperparams": {
+   "k": 20,
+   "train_stride": 100,
+   "n_ref": 894
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 19.4
+ },
+ "ridge": {
+  "version": "TEP1",
+  "detector": "ridge",
+  "status": "ok",
+  "seconds_fit_score": 17.3,
+  "seed": 20261203,
+  "hyperparams": {
+   "window": 10,
+   "alpha": 1.0,
+   "train_stride": 5
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 29.8
+ },
+ "ae": {
+  "version": "TEP1",
+  "detector": "ae",
+  "status": "ok",
+  "seconds_fit_score": 6.3,
+  "seed": 20261203,
+  "hyperparams": {
+   "arch": "53-64-16-64-53 ReLU",
+   "epochs": 10,
+   "train_stride": 5,
+   "lr": 0.001
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 18.4
+ },
+ "gru": {
+  "version": "TEP1",
+  "detector": "gru",
+  "status": "ok",
+  "seconds_fit_score": 88.8,
+  "seed": 20261203,
+  "hyperparams": {
+   "window": 30,
+   "epochs": 5,
+   "train_stride": 10,
+   "lr": 0.001,
+   "arch": "GRU 2x64"
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 101.9
+ },
+ "cnn": {
+  "version": "TEP1",
+  "detector": "cnn",
+  "status": "ok",
+  "seconds_fit_score": 54.5,
+  "seed": 20261203,
+  "hyperparams": {
+   "window": 30,
+   "epochs": 5,
+   "train_stride": 10,
+   "lr": 0.001,
+   "arch": "Conv1d(53,64,5)-Conv1d(64,64,5)-GAP-Linear"
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 67.6
+ },
+ "usad": {
+  "version": "TEP1",
+  "detector": "usad",
+  "status": "ok",
+  "seconds_fit_score": 40.8,
+  "seed": 20261203,
+  "hyperparams": {
+   "window": 10,
+   "latent": 40,
+   "epochs": 5,
+   "alpha": 0.5,
+   "beta": 0.5,
+   "train_stride": 10
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 52.7
+ },
+ "cusum": {
+  "version": "TEP1",
+  "detector": "cusum",
+  "status": "ok",
+  "seconds_fit_score": 24.3,
+  "seed": 20261203,
+  "hyperparams": {
+   "base": "ridge residual",
+   "k": 1.5,
+   "std_from": "first half of validation"
+  },
+  "n_tags": 53,
+  "n_train": 89318,
+  "n_val": 22330,
+  "n_test": 3309044,
+  "n_nan_test": 0,
+  "detectors_py_sha256": "468527e2fa5dc2e04283abe81d133605c10b6fd9a42762f6f7762b6f7450ce4f",
+  "wall_seconds": 35.8
+ }
+}

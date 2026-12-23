@@ -1,0 +1,330 @@
+{
+ "A1a": {
+  "n": 52,
+  "rho_dose": 0.7924103650474573,
+  "rho_dose_ci95": [
+   0.6743651520746071,
+   0.8727429847866554
+  ],
+  "rho_length": 0.18471702291522515,
+  "rho_length_ci95": [
+   -0.11127517615010532,
+   0.4717625627834701
+  ],
+  "delta_dose_minus_length": 0.6076933421322321,
+  "delta_ci95": [
+   0.33145314833866735,
+   0.8905473456643386
+  ],
+  "rho_dose_length": 0.2897377249473162,
+  "length_s_median": 131.5,
+  "length_s_range": [
+   55.0,
+   2051.0
+  ],
+  "max_abs_z": "not computed: not in any released result file; needs raw process data (to be analysed later)"
+ },
+ "A1b": {
+  "partial_rho_dose_given_length": 0.785522675096157,
+  "ci95": [
+   0.6547273886205419,
+   0.8706891145233188
+  ]
+ },
+ "A1c": {
+  "learned_sequential_10": {
+   "detectors": [
+    "iforest",
+    "hbos",
+    "knn",
+    "lof",
+    "ridge",
+    "ae",
+    "gru",
+    "cnn",
+    "usad",
+    "cusum"
+   ],
+   "rho": 0.7414210081209823,
+   "p_one_sided": 9.999000099990002e-05,
+   "ci95": [
+    0.5928576220156752,
+    0.8432571402899436
+   ]
+  },
+  "simple_4": {
+   "detectors": [
+    "range",
+    "zmax",
+    "mahal",
+    "pca"
+   ],
+   "rho": 0.7736657776616734,
+   "p_one_sided": 9.999000099990002e-05,
+   "ci95": [
+    0.615300752732456,
+    0.8737010718424044
+   ]
+  }
+ },
+ "A1d": {
+  "main": {
+   "rho": 0.7924103650474573,
+   "p": 9.999000099990002e-05,
+   "n": 52
+  },
+  "T_pt_validation_threshold": {
+   "rho": 0.8001090829332096,
+   "p": 0.0004997501249375312,
+   "n": 52,
+   "n_perm": 2000
+  }
+ },
+ "A2a": {
+  "cell:det_rate": {
+   "rho_strat": 0.709234047101864,
+   "ci95": [
+    0.4980699764768734,
+    0.8613063393673801
+   ],
+   "n_faults": 27,
+   "n_units": 108
+  },
+  "cell:log2D_med": {
+   "rho_strat": 0.4666666666666667,
+   "ci95": [
+    0.21481481481481482,
+    0.6814814814814815
+   ],
+   "n_faults": 27,
+   "n_units": 108
+  },
+  "run:det_rate": {
+   "rho_strat": 0.4116824467980932,
+   "ci95": [
+    0.30295919175174385,
+    0.5141194937253227
+   ],
+   "n_faults": 27,
+   "n_units": 2160
+  },
+  "run:log2D": {
+   "rho_strat": 0.3294803527841298,
+   "ci95": [
+    0.19385616903468988,
+    0.46513815880751475
+   ],
+   "n_faults": 27,
+   "n_units": 2160
+  }
+ },
+ "A2b": {
+  "n_faults": 27,
+  "n_det_monotone": 14,
+  "n_dose_monotone": 11,
+  "n_dose_flat": 17,
+  "median_rho_det": 0.7999999999999999,
+  "median_rho_dose": 0.6000000000000001,
+  "n_rho_dose_pos": 21,
+  "n_rho_det_pos": 24,
+  "max_dev_vs_released_R2_per_fault": 0.0,
+  "groups": [
+   {
+    "group": "Bathelt (IDV21-28)",
+    "n_faults": 8,
+    "median_rho_det": 0.8743416490252569,
+    "median_rho_dose": 0.4,
+    "n_det_monotone": 4,
+    "n_dose_monotone": 3,
+    "n_dose_flat": 5
+   },
+   {
+    "group": "random variation (IDV8-12)",
+    "n_faults": 5,
+    "median_rho_det": 1.0,
+    "median_rho_dose": 0.7999999999999999,
+    "n_det_monotone": 4,
+    "n_dose_monotone": 2,
+    "n_dose_flat": 3
+   },
+   {
+    "group": "slow drift (IDV13)",
+    "n_faults": 1,
+    "median_rho_det": 0.7999999999999999,
+    "median_rho_dose": 0.6000000000000001,
+    "n_det_monotone": 0,
+    "n_dose_monotone": 0,
+    "n_dose_flat": 1
+   },
+   {
+    "group": "step (IDV1-7)",
+    "n_faults": 6,
+    "median_rho_det": 1.0,
+    "median_rho_dose": 1.0,
+    "n_det_monotone": 6,
+    "n_dose_monotone": 4,
+    "n_dose_flat": 2
+   },
+   {
+    "group": "sticking valve (IDV14-15)",
+    "n_faults": 2,
+    "median_rho_det": 0.5581138830084189,
+    "median_rho_dose": 1.0,
+    "n_det_monotone": 0,
+    "n_dose_monotone": 2,
+    "n_dose_flat": 1
+   },
+   {
+    "group": "unknown type (IDV16-20)",
+    "n_faults": 5,
+    "median_rho_det": 0.6000000000000001,
+    "median_rho_dose": 0.39999999999999997,
+    "n_det_monotone": 0,
+    "n_dose_monotone": 0,
+    "n_dose_flat": 5
+   }
+  ]
+ },
+ "A2c": {
+  "c_by_window": {
+   "R_main": 1.0128947789210863,
+   "R_s1_W100": 1.4847814178864305,
+   "R_s2_whole": 1.8029137223714138
+  },
+  "c_main_released": 1.0128947789210863,
+  "c_main_reproduced": true,
+  "table": [
+   {
+    "window": "R_main",
+    "c_w": 1.0128947789210863,
+    "mag": 25,
+    "n_runs": 560,
+    "share_D_below_1": 0.6625
+   },
+   {
+    "window": "R_main",
+    "c_w": 1.0128947789210863,
+    "mag": 50,
+    "n_runs": 560,
+    "share_D_below_1": 0.5410714285714285
+   },
+   {
+    "window": "R_main",
+    "c_w": 1.0128947789210863,
+    "mag": 75,
+    "n_runs": 560,
+    "share_D_below_1": 0.4982142857142857
+   },
+   {
+    "window": "R_main",
+    "c_w": 1.0128947789210863,
+    "mag": 100,
+    "n_runs": 540,
+    "share_D_below_1": 0.49444444444444446
+   },
+   {
+    "window": "R_s1_W100",
+    "c_w": 1.4847814178864305,
+    "mag": 25,
+    "n_runs": 560,
+    "share_D_below_1": 0.44285714285714284
+   },
+   {
+    "window": "R_s1_W100",
+    "c_w": 1.4847814178864305,
+    "mag": 50,
+    "n_runs": 560,
+    "share_D_below_1": 0.3357142857142857
+   },
+   {
+    "window": "R_s1_W100",
+    "c_w": 1.4847814178864305,
+    "mag": 75,
+    "n_runs": 560,
+    "share_D_below_1": 0.3267857142857143
+   },
+   {
+    "window": "R_s1_W100",
+    "c_w": 1.4847814178864305,
+    "mag": 100,
+    "n_runs": 540,
+    "share_D_below_1": 0.31851851851851853
+   },
+   {
+    "window": "R_s2_whole",
+    "c_w": 1.8029137223714138,
+    "mag": 25,
+    "n_runs": 560,
+    "share_D_below_1": 0.3767857142857143
+   },
+   {
+    "window": "R_s2_whole",
+    "c_w": 1.8029137223714138,
+    "mag": 50,
+    "n_runs": 560,
+    "share_D_below_1": 0.29285714285714287
+   },
+   {
+    "window": "R_s2_whole",
+    "c_w": 1.8029137223714138,
+    "mag": 75,
+    "n_runs": 560,
+    "share_D_below_1": 0.2875
+   },
+   {
+    "window": "R_s2_whole",
+    "c_w": 1.8029137223714138,
+    "mag": 100,
+    "n_runs": 540,
+    "share_D_below_1": 0.28703703703703703
+   }
+  ]
+ },
+ "A3_solver_validation": {
+  "max_abs_dev_lod50": 0.00042480023010682544,
+  "max_abs_dev_width": 0.0005362511938919179,
+  "n_ok_reproduced": 14,
+  "n_ok_released": 14,
+  "passed": false,
+  "consequence": "fallback: hashed sklearn estimator for A3a(ii) (2,000 resamples) and A3b (200 resamples per draw)"
+ },
+ "A3a": {
+  "common_ruler_A1_n_ok": 2,
+  "common_ruler_A1_n": 14,
+  "own_ruler_R4_n_ok": 0,
+  "own_ruler_R4_n": 14,
+  "need": 8
+ },
+ "A3b": {
+  "n_draws": 1000,
+  "n_runs": 52,
+  "n_detectors": 14,
+  "bootstrap_resamples_per_draw": 200,
+  "median_n_ok": 14.0,
+  "p05_p95_n_ok": [
+   13.0,
+   14.0
+  ],
+  "share_draws_n_ok_ge_8": 1.0,
+  "median_of_median_width": 0.5400618233424964
+ },
+ "A3c": {
+  "detectors_by_band": {
+   "[0,2)": 12,
+   "[2,5)": 1,
+   "<0": 1
+  },
+  "runs_by_band": {
+   "<0": 1220,
+   "[0,2)": 572,
+   "[2,5)": 367,
+   ">=5": 61
+  },
+  "n_runs": 2220,
+  "hai_attacks_by_band_own_ruler": {
+   "<0": 29,
+   "[0,2)": 13,
+   ">=5": 10
+  }
+ }
+}

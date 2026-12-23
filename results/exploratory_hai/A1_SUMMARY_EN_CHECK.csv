@@ -1,0 +1,32 @@
+path,kind,status,original,english
+/label,label,identical (glossary),KHÁM PHÁ,EXPLORATORY
+/note_sha256,text,identical,0f0b2df4739be474757160ee51c6097c165d8967c546f3eb8b36718e11d10699,0f0b2df4739be474757160ee51c6097c165d8967c546f3eb8b36718e11d10699
+/seed,numeric,identical,20261214,20261214
+/n_boot,numeric,identical,2000,2000
+/reproduce_lod50_maxdev,numeric,identical,0.0,0.0
+/bands/22.04/<0,numeric,identical,31,31
+"/bands/22.04/[0,2)",numeric,identical,14,14
+"/bands/22.04/[2,5)",numeric,identical,2,2
+/bands/22.04/>=5,numeric,identical,10,10
+/bands/23.05/<0,numeric,identical,29,29
+"/bands/23.05/[0,2)",numeric,identical,13,13
+"/bands/23.05/[2,5)",numeric,identical,0,0
+/bands/23.05/>=5,numeric,identical,10,10
+/floor_at_minus8/22.04,numeric,identical,0,0
+/floor_at_minus8/23.05,numeric,identical,0,0
+/log2D_range/22.04/min,numeric,identical,-1.643748661173568,-1.643748661173568
+/log2D_range/22.04/max,numeric,identical,12.74223751384457,12.74223751384457
+/log2D_range/23.05/min,numeric,identical,-0.7165146600307467,-0.7165146600307467
+/log2D_range/23.05/max,numeric,identical,12.850698680702115,12.850698680702115
+/N0,numeric,identical,11,11
+/n_detectors_both_finite,numeric,identical,12,12
+/reading,text,replaced (free text),"(original text not shown, 72 characters)",LoD50 not estimable with this dose design (exploratory reading)
+/n_extrap_ref,numeric,identical,0,0
+/n_extrap_new,numeric,identical,0,0
+/n_delta_ci95_contains0_or_undet,numeric,identical,11,11
+/interaction/coef,numeric,identical,-0.0640650189093265,-0.0640650189093265
+/interaction/ci90[0],numeric,identical,-0.24321795876754987,-0.24321795876754987
+/interaction/ci90[1],numeric,identical,0.057992370242733404,0.057992370242733404
+/interaction/n_ok,numeric,identical,2000,2000
+/interaction/reading,text,replaced (free text),"(original text not shown, 22 characters)",no different slope seen (exploratory reading)
+/seconds,numeric,identical,402.8,402.8

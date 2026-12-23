@@ -1,0 +1,29 @@
+{
+ "H1": {
+  "label": "POST HOC",
+  "rho": 0.7924103650474573,
+  "rho_released": 0.7924103650474573,
+  "n": 52,
+  "ci95_lo": 0.665768298705926,
+  "ci95_hi": 0.870794915801737,
+  "n_boot": 2000,
+  "n_boot_finite": 2000,
+  "seed": 20261219,
+  "method": "percentile bootstrap, resample units with replacement",
+  "unit": "attack"
+ },
+ "R3": {
+  "label": "POST HOC",
+  "rho": 0.8877803613186939,
+  "rho_released": 0.8877803613186939,
+  "n": 111,
+  "ci95_lo": 0.8243612589359998,
+  "ci95_hi": 0.9277137125405686,
+  "n_boot": 2000,
+  "n_boot_finite": 2000,
+  "seed": 20261219,
+  "method": "percentile bootstrap, resample units with replacement",
+  "unit": "fault-magnitude cell"
+ },
+ "note": "Post hoc; requested after the preregistered runs; does not change any gate label. One numpy default_rng(seed) stream, H1 drawn before R3."
+}

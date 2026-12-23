@@ -1,0 +1,7 @@
+group,n_faults,median_rho_det,median_rho_dose,n_det_monotone,n_dose_monotone,n_dose_flat
+Bathelt (IDV21-28),8,0.8743416490252569,0.4,4,3,5
+random variation (IDV8-12),5,1.0,0.7999999999999999,4,2,3
+slow drift (IDV13),1,0.7999999999999999,0.6000000000000001,0,0,1
+step (IDV1-7),6,1.0,1.0,6,4,2
+sticking valve (IDV14-15),2,0.5581138830084189,1.0,0,2,1
+unknown type (IDV16-20),5,0.6000000000000001,0.39999999999999997,0,0,5

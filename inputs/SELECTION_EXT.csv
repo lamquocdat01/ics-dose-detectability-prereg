@@ -1,0 +1,6 @@
+path,run,seed,n_rows
+/Mode1/SpVariation/SimulationCompleted/SP1/tRamp_0/SpMagnitude100,100,3010000,2000
+/Mode1/SpVariation/SimulationCompleted/SP1/tRamp_10/SpMagnitude100,110,3010001,2000
+/Mode1/SpVariation/SimulationCompleted/SP1/tRamp_20/SpMagnitude100,120,3010002,2000
+/Mode1/SpVariation/SimulationCompleted/SP1/tRamp_30/SpMagnitude100,130,3010003,2000
+/Mode1/SpVariation/SimulationCompleted/SP1/tRamp_40/SpMagnitude100,140,3010004,2000

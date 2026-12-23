@@ -1,0 +1,22 @@
+# Files not distributed in this repository, with their SHA-256 so that they remain auditable.
+#
+# (1) Frozen code listed in the original hash lists. The hash lists themselves are unchanged;
+#     the SHA-256 lines below are copied from them.
+# l1_selfcheck.py (local environment self-check) is withheld because it contains machine-specific private paths; it is not required to reproduce any result. Its SHA-256 is listed so the frozen set remains auditable.
+#
+2bae3790691645b53aedc6aa8375c54cbf55165297d08f91c0972f07d8a809e2  N03_ICS-alert-budget-per-shift/code/l1_selfcheck.py
+#
+# (2) Original result files (paths relative to the repository root). The English version of each is released;
+#     the field-by-field comparison with the original is in the check file named below.
+#
+# results/hai_2305/gates.json (original) is withheld because one free-text field contains a non-English internal note; gates_en.json is identical in every numeric field and label.
+#     Comparison: results/hai_2305/GATES_EN_CHECK.csv
+92a709894ffd54f148151c088cec6e13d55656fef523e2a29eebc39aa928e1e5  results/hai_2305/gates.json
+#
+# results/tep_mode1/gates.json (original) is withheld because one free-text field contains a non-English internal note; gates_en.json is identical in every numeric field and label.
+#     Comparison: results/tep_mode1/GATES_EN_CHECK.csv
+96958790118451416444366d958ec899159c6dfa5a8dc3c4226e0eea9ab9f909  results/tep_mode1/gates.json
+#
+# results/exploratory_hai/a1_summary_KHAMPHA.json (original) is withheld because two free-text fields are not in English; a1_summary_exploratory.json is identical in every numeric field and label.
+#     Comparison: results/exploratory_hai/A1_SUMMARY_EN_CHECK.csv
+a0f61908a5f4ca135c537d822e1f0250a7f78be8ff6239bf6b2693c4ba9135fd  results/exploratory_hai/a1_summary_KHAMPHA.json

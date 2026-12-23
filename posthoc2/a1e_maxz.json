@@ -1,0 +1,32 @@
+{
+ "status": "post hoc, exploratory (addendum 1 of NOTE_POSTHOC2.md); changes no gate label",
+ "n": 52,
+ "n_train_rows": 896400,
+ "n_tags_sd0": 20,
+ "rho_dose": 0.7924103650474573,
+ "rho_maxz": 0.8182097768642057,
+ "rho_maxz_ci95": [
+  0.6906480314749699,
+  0.8911942453980899
+ ],
+ "delta_dose_minus_maxz": -0.025799411816748385,
+ "delta_ci95": [
+  -0.12568930408599,
+  0.08348476715834748
+ ],
+ "partial_rho_dose_given_maxz": 0.3702355533350189,
+ "partial_ci95": [
+  0.023496724455503725,
+  0.6314362350200733
+ ],
+ "rho_dose_maxz": 0.8193137037259266,
+ "maxz_median": 3.203357139461019,
+ "maxz_range": [
+  1.4504392619720194,
+  442.55401002362913
+ ],
+ "seed": 20261222,
+ "n_boot": 2000,
+ "reading_delta": "dose and max|z| comparable on this sample",
+ "reading_partial": "some"
+}
